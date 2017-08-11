@@ -11,12 +11,26 @@ As per the system overview, the lab uses Alexa Skill Kit,AWS, Api.ai,QnA Maker a
 
 
 
-## * Number System
-I am studying in the 9th grade of CBSE curriculum. I am lucky to have very good teachers in my school who help me in learning the subjects but i always wondered about people of my age who don't have access to good teachers. I also love observing my teachers style of teaching which is mostly unique with every teacher.My effort here is to show a topic of the 9th Grade Mathematics covered as an Alexa skills. It is WIP but a part of it shows the way it works. I am working on the Analytics part under the guidance of one of [my mentor](http://vsgupta.in/)
+##  Number System
+I am studying in the 9th grade of CBSE curriculum. I am lucky to have very good teachers in my school who help me in learning the subjects but i always wondered about people of my age who don't have access to good teachers. I also love observing my teachers style of teaching which is mostly unique with every teacher.My effort here is to show a topic of the 9th Grade Mathematics covered as an Alexa skills. It is WIP but a part of it shows the way it works. 
 
 The below video shows the Number System Alexa skill which provides a quick recap of the topic and also sends a email notification to a teacher in real time.
 
 Alexa GUI SKill on [Number System](https://www.youtube.com/watch?v=Sm99KS2GtyI) 
+![AI Driven Analytics](http://saylijain.in/wp-content/uploads/2017/08/fram-768x393.jpg)
+
+I am working on the Analytics part under the guidance of one of [my mentor](http://vsgupta.in/)
+
+## Electronic Piano Circuit
+
+I love playing with discrete electronic circuits. I am lucky to have both my parents to be electronics engineers with a lot of hands on experience.Whenever i interacted with my friends and found them to be very good on the usage part of devices like mobiles, pc's and the likewise but found them to have no idea on the behind the scene part of it.I have tried to create a set of skills and conversation bots in such a way that a new person should be able to make his first working gadget.
+
+ 
+1. [Converse with the Piano Circuit - QnA Maker](https://www.youtube.com/watch?v=HhIdguN4ZAw)
+2. [Converse using Tensor Flow](https://www.youtube.com/watch?v=E9mfLFzYlQo)
+3. [Alexa Skill to introduce Piano Circuit Steps](https://www.youtube.com/watch?v=ajlvB78AN1s) 
+
+
 
 
 
