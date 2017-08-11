@@ -13,7 +13,7 @@ As per the system overview, the lab uses Alexa Skill Kit,AWS, Api.ai,QnA Maker a
 
 ![Universal Learning Lab](http://saylijain.in/wp-content/uploads/2017/08/mini-lab-with-echo-and-home-768x749.jpg)
 
-![User Journey while choosing an experiment](http://saylijain.in/wp-content/uploads/2017/08/choose_experiment-768x357.png)![User Journey while doing an experiment](http://saylijain.in/wp-content/uploads/2017/08/GUI_alexa-768x361.png)
+![User Journey while choosing an experiment](http://saylijain.in/wp-content/uploads/2017/08/choose_experiment-768x357.png)!
 
 
 
@@ -38,7 +38,9 @@ I love playing with discrete electronic circuits. I am lucky to have both my par
 4. [Let's build the circuit - Hands On](https://www.youtube.com/watch?v=pmEju3jBRUU)
 5. [Troubleshoot to make it work](https://www.youtube.com/watch?v=HgwxfyaBWjk)
 
-The above videos provide a complete experience of making an Electronic Piano Circuit using Conversational Bots and Alexa skills.I have done a part of the above work as a finalist of Intel's [ISEF2017](https://student.societyforscience.org/intel-isef-2017).![Alexa Enabled GU Skill accessing Electronic Piano](http://saylijain.in/wp-content/uploads/2017/08/html-768x432.png)
+The above videos provide a complete experience of making an Electronic Piano Circuit using Conversational Bots and Alexa skills.I have done a part of the above work as a finalist of Intel's [ISEF2017](https://student.societyforscience.org/intel-isef-2017).
+[User Journey while doing an experiment](http://saylijain.in/wp-content/uploads/2017/08/GUI_alexa-768x361.png)
+![Alexa Enabled GU Skill accessing Electronic Piano](http://saylijain.in/wp-content/uploads/2017/08/html-768x432.png)
 
 
 ## Periodic Table
