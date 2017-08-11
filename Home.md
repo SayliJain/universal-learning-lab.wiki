@@ -7,7 +7,11 @@ This Project is based on a creating a Lab environment which uses **Natural Langu
 The below image is showing the Lab Environment which is divided into AI Enabled Teaching and Learning![Universal Learning Lab - System Overview](http://saylijain.in/wp-content/uploads/2017/08/System-architecture-768x422.png)
 
 **Universal Learning Lab - System Overview** :
-As per the system overview, the lab uses Alexa Skill Kit,AWS, Api.ai,QnA Maker and Google's Tensor Flow seq2seq library for the teaching part and a user learns by accessing the developed Alexa skills, Conversational Agents/Actions and various Conversational Bots to learn a topic of interest 
+As per the system overview, the lab uses Alexa Skill Kit,AWS, Api.ai,QnA Maker and Google's Tensor Flow seq2seq library for the teaching part and a user learns by accessing the developed Alexa skills, Conversational Agents/Actions and various Conversational Bots to learn a topic of interest
+
+ [Google Home introducing the User to the Lab](https://www.youtube.com/watch?v=b3JURjM7sQQ&t=36s)
+
+
 
 
 
@@ -29,6 +33,10 @@ I love playing with discrete electronic circuits. I am lucky to have both my par
 1. [Converse with the Piano Circuit - QnA Maker](https://www.youtube.com/watch?v=HhIdguN4ZAw)
 2. [Converse using Tensor Flow](https://www.youtube.com/watch?v=E9mfLFzYlQo)
 3. [Alexa Skill to introduce Piano Circuit Steps](https://www.youtube.com/watch?v=ajlvB78AN1s) 
+4. [Let's build the circuit - Hands On](https://www.youtube.com/watch?v=pmEju3jBRUU)
+5. [Troubleshoot to make it work](https://www.youtube.com/watch?v=HgwxfyaBWjk)
+
+The above videos provide a complete experience of making an Electronic Piano Circuit using Chat Bots and Alexa skills
 
 
 
