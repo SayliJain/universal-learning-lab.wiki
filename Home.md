@@ -27,7 +27,7 @@ I am working on the Analytics part under the guidance of one of [my mentor](http
 
 ## **Electronic Piano Circuit**
 
-I love playing with discrete electronic circuits. I am lucky to have both my parents to be electronics engineers with a lot of hands on experience.Whenever i interacted with my friends and found them to be very good on the usage part of devices like mobiles, pc's and the likewise but found them to have no idea on the behind the scene part of it.I have tried to create a set of skills and conversation bots in such a way that a new person should be able to make his first working gadget.
+I love playing with discrete electronic circuits. I am lucky to have both my parents to be electronics engineers with a lot of hands on experience.Whenever i interacted with my friends I found them to be very good on the usage part of devices like mobiles, pc's and the likewise but they had little or no idea on the behind the scene parts of it.I have tried to create a set of skills and conversation bots in such a way that a new person should be able to make his first working gadget, that is an Electronic Piano Circuit.
 
  
 1. [Converse with the Piano Circuit - QnA Maker](https://www.youtube.com/watch?v=HhIdguN4ZAw)
