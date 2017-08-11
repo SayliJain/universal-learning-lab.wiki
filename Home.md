@@ -41,6 +41,8 @@ The above videos provide a complete experience of making an Electronic Piano Cir
 Since the Periodic Table is the most important reference in the field of Chemistry i always wanted to bring it to life and make it interactive with a Physical Prototype. Below image shows an IoT enabled NLP driven Periodic Table Prototype.
 ![Periodic Table Prototype](http://saylijain.in/wp-content/uploads/2017/08/Periodic-Table-768x432.jpg)
 
+The below two videos shows the working prototypes:
+
 1. [Alexa-IFTTT applet driven Periodic Table ](https://www.youtube.com/watch?v=t2Awk1A2xo8)
 2. [Interaction with Element Copper ](https://www.youtube.com/watch?v=n9kl_S78XW8)
 
@@ -49,7 +51,7 @@ I have done part of the above work for my [IRIS 2016 Project](http://www.irisnat
 I intend to make a complete working prototype of the Periodic Table of 118 Elements as part of the MIT Launch Club activity in my school.I am being invited to participate in the [MIT Launch Club](https://mitlaunch.com/clubs/) as part of ISEF-MIT involvement.
 
 
-
+I wish to take this idea of Universal Learning Lab as a My Startup. I am working on creating tutorials in various languages like Hindi, Marathi,Kannada,Tamil,Malayalam etc...with the help of my friends in school and will be covering the "**how to**" part of most of my work so that people across India can make use of it and create or work on experiments
 
 
 
