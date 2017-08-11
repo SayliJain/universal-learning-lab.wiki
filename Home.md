@@ -11,9 +11,9 @@ As per the system overview, the lab uses Alexa Skill Kit,AWS, Api.ai,QnA Maker a
 
  [Google Home introducing the User to the Lab](https://www.youtube.com/watch?v=b3JURjM7sQQ&t=36s)
 
+![User Journey while choosing an experiment](http://saylijain.in/wp-content/uploads/2017/08/choose_experiment-768x357.png)!
 ![Universal Learning Lab](http://saylijain.in/wp-content/uploads/2017/08/mini-lab-with-echo-and-home-768x749.jpg)
 
-![User Journey while choosing an experiment](http://saylijain.in/wp-content/uploads/2017/08/choose_experiment-768x357.png)!
 
 
 
