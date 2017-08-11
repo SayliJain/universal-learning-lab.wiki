@@ -38,7 +38,9 @@ I love playing with discrete electronic circuits. I am lucky to have both my par
 4. [Let's build the circuit - Hands On](https://www.youtube.com/watch?v=pmEju3jBRUU)
 5. [Troubleshoot to make it work](https://www.youtube.com/watch?v=HgwxfyaBWjk)
 
-The above videos provide a complete experience of making an Electronic Piano Circuit using Conversational Bots and Alexa skills.I have done a part of the above work as a finalist of Intel's [ISEF2017](https://student.societyforscience.org/intel-isef-2017).
+The above videos provide a complete experience of making an Electronic Piano Circuit using Conversational Bots and Alexa skills.I have done a part of the above work as a finalist of Intel's [ISEF2017](https://student.societyforscience.org/intel-isef-2017).![Alexa Enabled GU Skill accessing Electronic Piano](http://saylijain.in/wp-content/uploads/2017/08/html-768x432.png)
+
+
 ## Periodic Table
 Since the Periodic Table is the most important reference in the field of Chemistry i always wanted to bring it to life and make it interactive with a Physical Prototype. Below image shows an IoT enabled NLP driven Periodic Table Prototype.
 ![Periodic Table Prototype](http://saylijain.in/wp-content/uploads/2017/08/Periodic-Table-768x432.jpg)
