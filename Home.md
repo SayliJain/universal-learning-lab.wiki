@@ -1,6 +1,6 @@
 # **Welcome to the universal-learning-lab** 
 
-This Project is based on a creating a Lab environment which uses **Natural Language Understanding (NLU)**, **Automatic Speech Recognition** and **AI**. I am sharing three major developments as a part of this wiki.
+This Project is based on creating a Lab environment which uses **Natural Language Understanding (NLU)**, **Automatic Speech Recognition** and **AI**. I am sharing three major developments as a part of this wiki.
 * ###  Number System - CBSE 9th Grade Mathematics
 * ###  Electronic Piano Circuit - A Fun Learning Hands On Project 
 * ###  Periodic Table - An IoT enabled prototype 
